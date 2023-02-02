@@ -1,4 +1,4 @@
-### Auto Import
+# Auto Import
 * 소스 상단에 클래스나 메소드 import를 자동으로 할 수 있도록 설정할 수 있다.
 * 위치 : File > Settings > Editor > General > Auto Import > Java
 * Insert imports on paste Always : 다른 파일에서 복사 붙여 넣기 한 소스의 imports를 자동으로 추가해줌
