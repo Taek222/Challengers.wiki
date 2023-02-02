@@ -1,3 +1,8 @@
+# Lombok
+https://projectlombok.org/
+## Data
+## Builder
+
 # Jackson
 ## JsonInclude
 ### NON_NULL
