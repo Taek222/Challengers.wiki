@@ -1,5 +1,1 @@
-Welcome to the Challengers wiki!
-
-First page
-
-test
+참고하면 좋을 개발 팁을 Wiki에 공유
