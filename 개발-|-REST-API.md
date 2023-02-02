@@ -1,13 +1,11 @@
-### GET
-## test
-# test
+# GET
 * 조회할 때 사용(select)
 
-### POST
+# POST
 * 추가할 때 사용(insert)
 
-### PUT
+# PUT
 * 수정할 때 사용(update)
 
-### DELETE
+# DELETE
 * 삭제할 때 사용(delete)
