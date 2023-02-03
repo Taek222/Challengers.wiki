@@ -3,6 +3,7 @@
 * Ctrl + Shift + F : 내용(?)으로 파일 찾기
 * Ctrl + Shift + A : Action 검색
 * Ctrl + P : 파라미터 보기
+* Ctrl + Shift + F9 : 해당 파일 recompile
 * F4 : Jump to Source(Commit, Git 등의 탭에서 활용 가능)
 
 # Settings
