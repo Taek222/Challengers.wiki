@@ -19,6 +19,17 @@ Lombok은 여러가지 @어노테이션을 제공하고 이를 기반으로 반�
 
 ## Data
 ## Builder
+* 클래스에 @Builder 선언하여 사용
+
+기존에 일부 변수를 이용해 만든 생성자를 이용해 Code param = new Code(comCd, defaultYn); 와 같이 작성하던 코드를 아래와 같은 방식으로 작성할 수 있다.
+```java
+Code input = Code.builder()
+                .comCd(comCd)
+                .defaultYn(defaultYn).build();
+        
+List<Code> resultList = codeService.getCodeList(input);
+```
+생성자에 들어갈 변수가 달라질 때 매번 생성자를 새로 만들어줄 필요가 없고, 순서를 혼동해서 다른 값을 매핑하는 문제를 줄일 수 있다.
 
 # Jackson
 ## JsonInclude
