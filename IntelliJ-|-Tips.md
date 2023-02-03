@@ -1,4 +1,7 @@
 # 단축키
+* Shift + Shift : 파일 명으로 파일 찾기
+* Ctrl + Shift + F : 내용(?)으로 파일 찾기
+* Ctrl + Shift + A : Action 검색
 * Ctrl + P : 파라미터 보기
 
 # Settings
