@@ -17,6 +17,10 @@ Lombok은 여러가지 @어노테이션을 제공하고 이를 기반으로 반�
 * API설명이나 내부 동작을 어느 정도 숙지하고 사용하는게 좋다
 * Lombok의 @DaTa 어노테이션이나 @tostring 어노테이션으로 자동 생성되는 toString() 메서드는 순환 참조 또는 무한재귀호출로 StackOverflowError가 발생할 수 있다.
 
+## NoArgsConstructor
+## RequiredArgsConstructor
+## AllArgsConstructor
+
 ## Data
 ## Builder
 * 클래스에 @Builder 선언하여 사용
