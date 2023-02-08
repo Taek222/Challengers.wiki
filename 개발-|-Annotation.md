@@ -1,3 +1,70 @@
+# 의존성 주입
+클래스에서 다른 클래스가 호출되어야 하는 경우 의존성을 가진다고 한다.
+의존성 주입에는 크게 필드 주입, setter 주입, 생성자 주입이 있으며, 순환 참조 방지를 위해 생성자 주입을 사용하는 것을 권장한다.
+
+## 필드 주입
+@Autowired를 활용한 주입 방법이다.
+사용법이 간단해서 자주 사용하지만, 순환 참조하는 구조가 되었을 경우 StackOverflowError 오류가 발생하기 전까지는 알 수 없다.
+(IntelliJ에서는 이런 상황에서 경고가 발생한다.)
+
+* 순환 참조 예시
+```java
+@Service
+public class CodeService {
+    @Autowired
+    private UserService userService;
+}
+
+@Service
+public class UserController {
+    @Autowired
+    private CodeService codeService;
+}
+```
+
+## setter 주입
+주입 받는 객체가 변경될 가능성이 있는 가능성이 있는 경우 사용한다.
+
+* setter 주입 예시
+```java
+@Service
+public class CodeService {
+
+    private UserService userService;
+
+    @Autowired
+    public void setCodeService(UserService userService) {
+        this.userService = userService;
+    }
+}
+```
+
+## 생성자 주입
+스프링에서 공식적으로 추천하는 방법은 생성자 주입이다.
+Lombok의 @RequiredArgsConstructor를 사용해서 간단하게 작성할 수 있다. (아래 Lombok 설명 참고)
+
+* 생성자 주입 예시
+```java
+@Service
+public class CodeService {
+
+    private UserService userService;
+
+    public CodeService(UserService userService) {
+        this.userService = userService;
+    }
+}
+```
+
+* @RequiredArgsConstructor을 사용하여 작성한 생성자 주입 예시
+```java
+@RequiredArgsConstructor
+@Service
+public class CodeService {
+    private final UserService userService;
+}
+```
+
 # Lombok
 https://projectlombok.org/
 
@@ -18,7 +85,10 @@ Lombok은 여러가지 @어노테이션을 제공하고 이를 기반으로 반�
 * Lombok의 @DaTa 어노테이션이나 @tostring 어노테이션으로 자동 생성되는 toString() 메서드는 순환 참조 또는 무한재귀호출로 StackOverflowError가 발생할 수 있다.
 
 ## NoArgsConstructor
+
 ## RequiredArgsConstructor
+final 필드에 대해 생성자를 만들어준다.
+
 ## AllArgsConstructor
 
 ## Data
